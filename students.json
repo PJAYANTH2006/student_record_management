@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3",
+    "name": "ram",
+    "email": "ram@example.com",
+    "course": "robotics"
+  },
+  {
+    "id": "4",
+    "name": "sai",
+    "email": "sai@example.com",
+    "course": "cse"
+  },
+  {
+    "id": "5",
+    "name": "sai",
+    "email": "rohit@example.com",
+    "course": "bba"
+  },
+  {
+    "id": "6",
+    "name": "sanddep",
+    "email": "sandy@example.com",
+    "course": "agriculture"
+  },
+  {
+    "id": "7",
+    "name": "anvesh",
+    "email": "anv@example.com"
+  },
+  {
+    "id": "8",
+    "name": "vigneh",
+    "email": "vigneh@example.com",
+    "course": "mba"
+  }
+]
